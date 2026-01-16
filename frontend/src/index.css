@@ -1,0 +1,21 @@
+body {
+  background: black;
+  color: white;
+}
+
+li {
+  list-style-type: square;
+}
+
+a {
+  color: cornflowerblue;
+}
+
+label {
+  display: inline-block;
+  min-width: 6em;
+}
+
+.error {
+  color: red;
+}

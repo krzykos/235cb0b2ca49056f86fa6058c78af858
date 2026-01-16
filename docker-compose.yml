@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:17
+    container_name: postgres_db
+    restart: always
+    environment:
+      POSTGRES_USER: factory
+      POSTGRES_PASSWORD: factory
+      POSTGRES_DB: factory
+    ports:
+      - "5433:5432"
+    volumes:
+      - ./db-init/:/docker-entrypoint-initdb.d/
